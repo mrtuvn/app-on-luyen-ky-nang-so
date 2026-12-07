@@ -1,0 +1,88 @@
+/* Nguồn Tailwind. KHÔNG sửa css/app.css — file đó được sinh ra:
+   powershell -File tools/tailwind.ps1   (thêm -Watch khi phát triển) */
+@import "tailwindcss";
+@source "../index.html";
+@source "../js";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --color-brand-50: #eef4ff;
+  --color-brand-100: #dbe6ff;
+  --color-brand-600: #2f5bd3;
+  --color-brand-700: #2547b0;
+  --color-brand-800: #1f3a8f;
+  --color-brand-900: #1c2f6e;
+}
+
+@layer base {
+  html { font-size: calc(100% * var(--app-scale, 1)); -webkit-text-size-adjust: 100%; }
+  body { @apply bg-slate-100 text-slate-900 antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-blue-600; }
+  [hidden] { display: none !important; }
+}
+
+@layer components {
+  .brand-gradient { @apply bg-linear-to-r from-brand-900 via-brand-600 to-cyan-500; }
+  .card { @apply bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5; }
+  .menu-row {
+    @apply flex min-w-0 items-center gap-3 w-full text-left p-3 sm:p-4 rounded-xl border border-slate-200 bg-white
+      text-slate-900 transition hover:border-blue-300 hover:bg-brand-50/60;
+  }
+  .icon-tile { @apply grid place-items-center size-10 shrink-0 rounded-lg bg-brand-50 text-brand-700; }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 min-h-11 px-4 rounded-xl border border-slate-300 bg-white
+      font-medium text-slate-800 transition hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply border-transparent text-white font-semibold shadow-md bg-linear-to-r from-brand-600 to-cyan-500
+      hover:from-brand-700 hover:to-cyan-600 hover:bg-transparent;
+  }
+  .btn-danger { @apply text-red-700 border-red-300 hover:bg-red-50; }
+  .chip { @apply inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-xs font-medium bg-brand-50 text-brand-700; }
+  .chip-amber { @apply bg-amber-100 text-amber-800; }
+  .link-back { @apply inline-flex items-center gap-1 text-sm font-medium text-brand-700 hover:underline mb-3; }
+  .section-label { @apply text-brand-700 font-bold mt-6 mb-2; }
+  .notice { @apply rounded-xl bg-brand-50 border border-brand-100 px-4 py-3 text-sm text-slate-700; }
+  .notice-warn { @apply bg-amber-50 border-amber-200; }
+  .field { @apply w-full min-h-11 rounded-xl border border-slate-300 bg-white px-3 font-normal focus:border-brand-600 focus:ring-2 focus:ring-brand-100 outline-none; }
+
+  /* Phương án trả lời */
+  .opt {
+    @apply flex items-start gap-3 w-full text-left p-3 rounded-xl border border-slate-200 bg-white transition
+      hover:border-blue-300 disabled:hover:border-slate-200 disabled:cursor-default;
+  }
+  .opt-key { @apply grid place-items-center size-7 shrink-0 rounded-full bg-brand-50 text-brand-700 font-bold text-sm; }
+  .opt.is-selected { @apply border-brand-600 bg-brand-50; }
+  .opt.is-selected .opt-key { @apply bg-brand-600 text-white; }
+  .opt.is-correct { @apply border-green-600 bg-green-50; }
+  .opt.is-correct .opt-key { @apply bg-green-700 text-white; }
+  .opt.is-wrong { @apply border-red-500 bg-red-50; }
+  .opt.is-wrong .opt-key { @apply bg-red-600 text-white; }
+
+  .qcell { @apply h-9 min-w-9 rounded-lg border border-slate-300 bg-white text-sm hover:border-brand-600; }
+  .qcell.is-done { @apply bg-brand-50 border-brand-600 text-brand-800; }
+  .qcell.is-marked { @apply ring-2 ring-amber-400 ring-offset-1; }
+  .qcell.is-cur { @apply outline-2 outline-brand-600 font-bold; }
+
+  .explain { @apply rounded-r-xl border-l-4 border-brand-600 bg-brand-50 px-4 py-3 text-slate-800; }
+
+  .score-ring {
+    --p: 0;
+    @apply grid place-items-center size-28 shrink-0 rounded-full;
+    background: conic-gradient(var(--color-cyan-500) calc(var(--p) * 1%), var(--color-slate-200) 0);
+  }
+  .score-ring > span { @apply flex flex-col items-center justify-center size-22 rounded-full bg-white; }
+
+  /* Nội dung bài học xuất từ Google Docs */
+  .lesson-prose { @apply leading-relaxed break-words; }
+  .lesson-prose h1, .lesson-prose h2 { @apply text-lg font-bold mt-6 mb-2 first:mt-0; }
+  .lesson-prose h3 { @apply font-semibold mt-4 mb-1; }
+  .lesson-prose p { @apply my-2; }
+  .lesson-prose ul { @apply list-disc pl-6 my-2 space-y-1; }
+  .lesson-prose ol { @apply list-decimal pl-6 my-2 space-y-1; }
+  .lesson-prose a { @apply text-brand-700 underline; }
+  .lesson-prose code { @apply rounded bg-slate-100 px-1 text-[0.9em]; }
+  .lesson-prose img { @apply max-w-full h-auto rounded-lg; }
+  .lesson-prose table { @apply block overflow-x-auto border-collapse; }
+  .lesson-prose td, .lesson-prose th { @apply border border-slate-300 px-2 py-1; }
+}

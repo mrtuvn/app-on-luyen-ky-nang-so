@@ -1,0 +1,243 @@
+{
+  "groups": [
+    {
+      "id": "1",
+      "title": "Nhận thức số và tư duy chuyển đổi số",
+      "description": "Hiểu đúng về chuyển đổi số, công nghệ số, dữ liệu số và trí tuệ nhân tạo.",
+      "lessons": [],
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Nhận thức về chuyển đổi số, đổi mới sáng tạo",
+          "lessons": [
+            {
+              "id": "demo-1-1",
+              "title": "Chuyển đổi số là gì?",
+              "summary": "Khái niệm, ba trụ cột và vai trò của cán bộ",
+              "type": "doc",
+              "updated": "2026-12-07",
+              "html": "<h2>1. Số hóa và chuyển đổi số</h2><p><strong>Số hóa</strong> là chuyển thông tin từ dạng vật lý (giấy tờ, sổ sách) sang dạng số. <strong>Chuyển đổi số</strong> rộng hơn: thay đổi cách làm việc, cách phục vụ người dân dựa trên công nghệ số và dữ liệu.</p><p>Ví dụ: scan sổ hộ tịch thành tệp PDF là số hóa; còn tổ chức lại quy trình để người dân nộp hồ sơ trực tuyến, cán bộ xử lý và trả kết quả điện tử là chuyển đổi số.</p><h2>2. Ba trụ cột</h2><ul><li><strong>Chính quyền số:</strong> cơ quan nhà nước làm việc, phục vụ người dân trên môi trường số.</li><li><strong>Kinh tế số:</strong> doanh nghiệp, hộ kinh doanh ứng dụng công nghệ số để sản xuất, kinh doanh.</li><li><strong>Xã hội số:</strong> người dân có kỹ năng số, sử dụng dịch vụ số an toàn.</li></ul><h2>3. Nhận thức đóng vai trò quyết định</h2><p>Chuyển đổi số trước hết là chuyển đổi về nhận thức. Công nghệ chỉ là công cụ; người dân, doanh nghiệp là trung tâm. Mỗi cán bộ cần chủ động học kỹ năng số và đề xuất cách làm mới hiệu quả hơn.</p>"
+            }
+          ]
+        },
+        { "id": "1.2", "title": "Nhận thức về công nghệ số, dữ liệu số, AI", "lessons": [] }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Khai thác dữ liệu và thông tin",
+      "description": "Tìm kiếm, kiểm chứng và quản lý dữ liệu phục vụ công việc.",
+      "lessons": [],
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Tìm kiếm, lọc, khai thác thông tin",
+          "lessons": [
+            {
+              "id": "demo-2-1",
+              "title": "Tìm kiếm và kiểm chứng thông tin",
+              "summary": "Toán tử tìm kiếm, đánh giá nguồn tin",
+              "type": "doc",
+              "updated": "2026-12-07",
+              "html": "<h2>1. Tìm kiếm hiệu quả</h2><ul><li><strong>Dấu ngoặc kép</strong> để tìm đúng cụm từ: <code>\"chữ ký số\"</code>.</li><li><strong>site:</strong> để giới hạn trang web: <code>site:gov.vn thủ tục khai sinh</code>.</li><li><strong>filetype:</strong> để tìm loại tệp: <code>filetype:pdf quy chế</code>.</li><li><strong>Dấu trừ</strong> để loại từ khóa: <code>chữ ký số -quảng cáo</code>.</li></ul><h2>2. Kiểm chứng thông tin</h2><p>Trước khi sử dụng hoặc chia sẻ, hãy kiểm tra: nguồn đăng tải có phải cơ quan chính thức không; ngày đăng, văn bản còn hiệu lực không; có nguồn chính thống thứ hai xác nhận không. Văn bản pháp luật nên tra cứu trên cổng thông tin chính thức của cơ quan nhà nước.</p><h2>3. Quản lý và lưu trữ dữ liệu công việc</h2><p>Đặt tên tệp thống nhất, ví dụ <code>2026-12-07_BaoCao_ChuyenDoiSo_v2.docx</code>; sắp xếp thư mục theo năm, lĩnh vực. Áp dụng nguyên tắc sao lưu <strong>3-2-1</strong>: 3 bản sao, trên 2 loại phương tiện, 1 bản ở nơi khác.</p>"
+            }
+          ]
+        },
+        { "id": "2.2", "title": "Kiểm chứng, xác thực dữ liệu", "lessons": [] },
+        { "id": "2.3", "title": "Quản lý, lưu trữ, phân tích dữ liệu công việc", "lessons": [] }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Giao tiếp, hợp tác và thực thi công vụ trên môi trường số",
+      "description": "Thư điện tử, họp trực tuyến, chữ ký số và ứng xử trên mạng.",
+      "lessons": [],
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Giao tiếp và phối hợp",
+          "lessons": [
+            {
+              "id": "demo-3-1",
+              "title": "Làm việc trên môi trường số",
+              "summary": "Thư công vụ, họp trực tuyến, ký số",
+              "type": "doc",
+              "updated": "2026-12-07",
+              "html": "<h2>1. Thư điện tử công vụ</h2><p>Dùng hộp thư công vụ cho công việc; tiêu đề ngắn gọn, rõ nội dung. Trường <strong>CC</strong> gửi đồng thời để biết; trường <strong>BCC</strong> gửi mà những người nhận khác không thấy địa chỉ.</p><h2>2. Họp trực tuyến</h2><p>Kiểm tra camera, micro trước giờ họp; tắt micro khi không phát biểu; dùng chức năng giơ tay hoặc trò chuyện để xin ý kiến; chia sẻ đúng cửa sổ cần trình bày.</p><h2>3. Văn bản điện tử và chữ ký số</h2><p>Theo Nghị định 30/2020/NĐ-CP, văn bản điện tử được ký số bởi người có thẩm quyền và ký số của cơ quan, tổ chức theo quy định có giá trị pháp lý như bản gốc văn bản giấy. Thiết bị ký số (USB token, SIM ký số) và mã PIN phải tự quản lý, không giao cho người khác.</p><h2>4. Quy tắc ứng xử trên mạng xã hội</h2><p>Bộ quy tắc ứng xử trên mạng xã hội (Quyết định 874/QĐ-BTTTT) yêu cầu tôn trọng, tuân thủ pháp luật; cán bộ không đăng tải thông tin chưa được kiểm chứng, không tiết lộ thông tin nội bộ của cơ quan.</p>"
+            }
+          ]
+        },
+        { "id": "3.2", "title": "Danh tính số, chữ ký số, tài khoản công vụ", "lessons": [] },
+        { "id": "3.3", "title": "Quy tắc ứng xử số", "lessons": [] }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Sáng tạo nội dung số và tự động hóa",
+      "description": "Soạn thảo văn bản, bảng tính và tự động hóa tác vụ lặp lại.",
+      "lessons": [],
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Soạn thảo, tái tạo, tích hợp nội dung số",
+          "lessons": [
+            {
+              "id": "demo-4-1",
+              "title": "Soạn thảo văn bản và bảng tính",
+              "summary": "Thể thức văn bản, hàm thường dùng",
+              "type": "doc",
+              "updated": "2026-12-07",
+              "html": "<h2>1. Soạn thảo văn bản hành chính</h2><p>Văn bản hành chính dùng phông chữ tiếng Việt <strong>Times New Roman</strong> (bộ mã Unicode), khổ giấy A4. Dùng <em>Styles</em> (kiểu định dạng) cho tiêu đề để tạo mục lục tự động; dùng <em>Theo dõi thay đổi</em> khi góp ý văn bản.</p><h2>2. Bảng tính: các hàm thường dùng</h2><ul><li><code>=SUM(A1:A10)</code>: tính tổng.</li><li><code>=AVERAGE(A1:A10)</code>: tính trung bình.</li><li><code>=COUNTIF(B:B;\"Đạt\")</code>: đếm số ô thỏa điều kiện.</li><li><code>=SUMIF(C:C;\"Tổ 1\";D:D)</code>: tính tổng có điều kiện.</li></ul><p>Địa chỉ <strong>tuyệt đối</strong> <code>$A$1</code> không đổi khi sao chép công thức.</p><h2>3. Tự động hóa tác vụ</h2><p>Chức năng <strong>trộn thư (Mail Merge)</strong> tạo hàng loạt giấy mời, thông báo từ danh sách trong bảng tính. Biểu mẫu trực tuyến (Google Forms) giúp thu thập số liệu tự động thay cho tổng hợp thủ công.</p><h2>4. Bản quyền</h2><p>Chỉ dùng hình ảnh, tư liệu có giấy phép phù hợp và ghi rõ nguồn.</p>"
+            }
+          ]
+        },
+        { "id": "4.2", "title": "Tự động hóa tác vụ", "lessons": [] }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "An toàn thông tin và sử dụng AI có trách nhiệm",
+      "description": "Bảo vệ thiết bị, tài khoản, dữ liệu cá nhân và sử dụng AI an toàn.",
+      "lessons": [],
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Bảo vệ thiết bị, tài khoản",
+          "lessons": [
+            {
+              "id": "demo-5-1",
+              "title": "An toàn tài khoản và phòng chống lừa đảo",
+              "summary": "Mật khẩu, xác thực hai yếu tố, nhận diện lừa đảo",
+              "type": "doc",
+              "updated": "2026-12-07",
+              "html": "<h2>1. Mật khẩu mạnh</h2><p>Dài từ 12 ký tự, kết hợp chữ hoa, chữ thường, số và ký tự đặc biệt; không dùng ngày sinh, số điện thoại; mỗi hệ thống một mật khẩu riêng. Bật <strong>xác thực hai yếu tố</strong> (mật khẩu + mã trên điện thoại) cho email và tài khoản công vụ.</p><h2>2. Mã OTP</h2><p>Không cung cấp mã OTP cho bất kỳ ai, kể cả người tự xưng là nhân viên ngân hàng, công an hay cán bộ nhà mạng.</p><h2>3. Nhận diện lừa đảo</h2><ul><li>Cuộc gọi giả danh cơ quan chức năng, yêu cầu cài ứng dụng qua đường link hoặc chuyển tiền.</li><li>Email, tin nhắn có đường link lạ, tạo cảm giác gấp gáp.</li><li>Xử lý: không làm theo, ngắt liên lạc, xác minh trực tiếp với cơ quan liên quan.</li></ul><h2>4. Bảo vệ thiết bị</h2><p>Khóa màn hình khi rời máy (<code>Windows + L</code>); cập nhật hệ điều hành; không cắm USB không rõ nguồn gốc; hạn chế dùng Wi-Fi công cộng để truy cập hệ thống công vụ.</p><h2>5. Sử dụng AI có trách nhiệm</h2><p>Không nhập tài liệu mật, dữ liệu cá nhân của người dân vào công cụ AI công cộng. AI có thể tạo thông tin sai nhưng trông như thật (ảo giác), vì vậy phải kiểm tra lại; người sử dụng chịu trách nhiệm về nội dung cuối cùng.</p>"
+            }
+          ]
+        },
+        { "id": "5.2", "title": "Bảo vệ dữ liệu cá nhân, bí mật nhà nước", "lessons": [] },
+        { "id": "5.3", "title": "Sử dụng AI có trách nhiệm", "lessons": [] }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Giải quyết vấn đề và cải tiến quy trình",
+      "description": "Xử lý sự cố, lựa chọn giải pháp số và cải tiến quy trình.",
+      "lessons": [],
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "Xác định nhu cầu, lựa chọn giải pháp",
+          "lessons": [
+            {
+              "id": "demo-6-1",
+              "title": "Xử lý sự cố và cải tiến quy trình",
+              "summary": "Sự cố thường gặp, tái cấu trúc quy trình",
+              "type": "doc",
+              "updated": "2026-12-07",
+              "html": "<h2>1. Sự cố máy tính thường gặp</h2><ul><li><strong>Mất mạng:</strong> kiểm tra cáp mạng, Wi-Fi, khởi động lại thiết bị mạng và máy tính.</li><li><strong>Ứng dụng bị treo:</strong> mở Task Manager bằng <code>Ctrl + Shift + Esc</code> để đóng ứng dụng.</li><li><strong>Máy chậm bất thường sau khi cài phần mềm lạ:</strong> ngắt mạng, quét mã độc, báo bộ phận công nghệ thông tin.</li></ul><h2>2. Lựa chọn giải pháp số</h2><p>Xác định rõ vấn đề và người sử dụng; ưu tiên hệ thống, nền tảng dùng chung đã được triển khai trước khi đề xuất phần mềm mới.</p><h2>3. Cải tiến quy trình</h2><p>Rà soát, cắt giảm bước thừa, giấy tờ trùng lặp <strong>trước khi</strong> số hóa. Số hóa một quy trình chưa hợp lý chỉ làm việc sai nhanh hơn.</p>"
+            }
+          ]
+        },
+        { "id": "6.2", "title": "Cải tiến, tái cấu trúc quy trình số", "lessons": [] }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Khai thác hệ thống và nền tảng số dùng chung",
+      "description": "Dịch vụ công trực tuyến, hệ thống dùng chung, dashboard và chia sẻ dữ liệu.",
+      "lessons": [],
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Sử dụng hệ thống, nền tảng dùng chung",
+          "lessons": [
+            {
+              "id": "demo-7-1",
+              "title": "Dịch vụ công trực tuyến và nền tảng dùng chung",
+              "summary": "Cổng DVC quốc gia, VNeID, dashboard",
+              "type": "doc",
+              "updated": "2026-12-07",
+              "html": "<h2>1. Cổng Dịch vụ công quốc gia</h2><p>Địa chỉ: <strong>dichvucong.gov.vn</strong>. Người dân, doanh nghiệp có thể đăng nhập bằng tài khoản định danh điện tử <strong>VNeID</strong> để nộp hồ sơ, tra cứu tiến độ, thanh toán trực tuyến.</p><h2>2. Tài khoản trên hệ thống dùng chung</h2><p>Mỗi cán bộ dùng tài khoản riêng, không cho mượn, không dùng chung tài khoản; đổi mật khẩu khi được cấp lần đầu.</p><h2>3. Dashboard và báo cáo điều hành</h2><p>Dashboard tổng hợp chỉ tiêu (số hồ sơ, tỷ lệ đúng hạn, phản ánh của người dân…) theo thời gian thực, giúp lãnh đạo theo dõi và chỉ đạo kịp thời. Số liệu chỉ có ý nghĩa khi cán bộ cập nhật đầy đủ, đúng hạn.</p><h2>4. Liên thông, chia sẻ dữ liệu</h2><p>Khi dữ liệu đã có trong cơ sở dữ liệu được kết nối, chia sẻ, người dân không phải cung cấp lại thông tin đó.</p>"
+            }
+          ]
+        },
+        { "id": "7.2", "title": "Dashboard, báo cáo, dữ liệu điều hành", "lessons": [] },
+        { "id": "7.3", "title": "Liên thông, chia sẻ dữ liệu", "lessons": [] }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Lãnh đạo số và quản trị thay đổi",
+      "description": "Dẫn dắt chuyển đổi số và ra quyết định dựa trên dữ liệu.",
+      "lessons": [],
+      "topics": [
+        {
+          "id": "8.1",
+          "title": "Lãnh đạo chuyển đổi số",
+          "lessons": [
+            {
+              "id": "demo-8-1",
+              "title": "Quản trị thay đổi và ra quyết định dựa trên dữ liệu",
+              "summary": "Dẫn dắt thay đổi, dùng số liệu để chỉ đạo",
+              "type": "doc",
+              "updated": "2026-12-07",
+              "html": "<h2>1. Quản trị thay đổi</h2><p>Khi đưa vào sử dụng một hệ thống mới, cần: giải thích rõ lợi ích; tập huấn, hướng dẫn cụ thể; có người hỗ trợ tại chỗ; ghi nhận khó khăn để điều chỉnh. Người đứng đầu gương mẫu sử dụng trước.</p><h2>2. Ra quyết định dựa trên dữ liệu</h2><p>Là dùng số liệu được thu thập, phân tích (thay vì chỉ dựa vào cảm tính) để đánh giá tình hình và lựa chọn phương án. Cần xác định chỉ số đo lường (KPI) rõ ràng, nguồn dữ liệu tin cậy và thường xuyên theo dõi.</p>"
+            }
+          ]
+        },
+        { "id": "8.2", "title": "Ra quyết định dựa trên dữ liệu", "lessons": [] }
+      ]
+    }
+  ],
+  "questions": [
+    { "id": "D101", "group": "1", "topic": "1.1", "level": 1, "q": "Số hóa (digitization) là gì?", "options": ["Chuyển thông tin từ dạng vật lý (giấy tờ, sổ sách) sang dạng số", "Mua sắm máy tính mới cho cơ quan", "Thay đổi toàn bộ mô hình hoạt động của tổ chức", "Đăng tải thông tin lên mạng xã hội"], "answer": 0, "explain": "Số hóa là bước chuyển dữ liệu sang dạng số; chuyển đổi số rộng hơn, thay đổi cả cách làm việc." },
+    { "id": "D102", "group": "1", "topic": "1.1", "level": 1, "q": "Ba trụ cột của chuyển đổi số quốc gia là gì?", "options": ["Hạ tầng, nhân lực, tài chính", "Chính quyền số, kinh tế số, xã hội số", "Internet, điện thoại, máy tính", "Đào tạo, tuyên truyền, kiểm tra"], "answer": 1, "explain": "Chương trình Chuyển đổi số quốc gia xác định ba trụ cột: chính quyền số, kinh tế số, xã hội số.", "ref": "QĐ 749/QĐ-TTg" },
+    { "id": "D103", "group": "1", "topic": "1.1", "level": 2, "q": "Yếu tố nào đóng vai trò quyết định trong chuyển đổi số?", "options": ["Kinh phí đầu tư", "Phần mềm hiện đại", "Nhận thức", "Tốc độ đường truyền Internet"], "answer": 2, "explain": "Chuyển đổi số trước hết là chuyển đổi nhận thức; công nghệ chỉ là công cụ.", "ref": "QĐ 749/QĐ-TTg" },
+    { "id": "D104", "group": "1", "topic": "1.1", "level": 2, "q": "Ví dụ nào thể hiện chuyển đổi số chứ không chỉ là số hóa?", "options": ["Scan sổ hộ tịch thành tệp PDF", "Gõ lại văn bản giấy vào máy tính", "Chụp ảnh biên bản cuộc họp", "Tổ chức lại quy trình để người dân nộp hồ sơ và nhận kết quả trực tuyến"], "answer": 3, "explain": "Chuyển đổi số làm thay đổi cách phục vụ người dân, không chỉ đổi định dạng tài liệu." },
+    { "id": "D105", "group": "1", "topic": "1.2", "level": 2, "q": "Trong chính quyền số, ai là trung tâm phục vụ?", "options": ["Người dân và doanh nghiệp", "Nhà cung cấp phần mềm", "Bộ phận công nghệ thông tin", "Cán bộ lãnh đạo"], "answer": 0, "explain": "Chuyển đổi số lấy người dân, doanh nghiệp làm trung tâm." },
+
+    { "id": "D201", "group": "2", "topic": "2.1", "level": 1, "q": "Muốn chỉ tìm kết quả trên các trang có tên miền gov.vn, cần thêm vào từ khóa?", "options": ["link:gov.vn", "site:gov.vn", "go:gov.vn", "\"gov.vn\""], "answer": 1, "explain": "Toán tử site: giới hạn kết quả trong một tên miền." },
+    { "id": "D202", "group": "2", "topic": "2.1", "level": 1, "q": "Để tìm chính xác cụm từ \"chữ ký số\" theo đúng thứ tự, ta nên?", "options": ["Viết hoa toàn bộ cụm từ", "Thêm dấu trừ trước cụm từ", "Đặt cụm từ trong dấu ngoặc kép", "Thêm dấu cộng sau cụm từ"], "answer": 2, "explain": "Dấu ngoặc kép yêu cầu công cụ tìm kiếm khớp đúng cụm từ." },
+    { "id": "D203", "group": "2", "topic": "2.2", "level": 2, "q": "Nhận được một văn bản được chia sẻ trên mạng xã hội, cách kiểm chứng phù hợp nhất là?", "options": ["Tin ngay vì có nhiều người chia sẻ", "Đối chiếu với nguồn chính thức của cơ quan ban hành", "Chuyển tiếp cho đồng nghiệp hỏi ý kiến", "Xem số lượt thích của bài đăng"], "answer": 1, "explain": "Văn bản cần tra cứu, đối chiếu tại cổng thông tin chính thức của cơ quan nhà nước." },
+    { "id": "D204", "group": "2", "topic": "2.3", "level": 2, "q": "Nguyên tắc sao lưu 3-2-1 là gì?", "options": ["3 bản sao, trên 2 loại phương tiện, 1 bản ở nơi khác", "Sao lưu 3 lần mỗi ngày, giữ 2 tuần, xóa sau 1 tháng", "3 người quản lý, 2 mật khẩu, 1 máy chủ", "3 thư mục, 2 ổ đĩa, 1 máy tính"], "answer": 0, "explain": "Nguyên tắc 3-2-1 giúp không mất dữ liệu khi một thiết bị hoặc một địa điểm gặp sự cố." },
+    { "id": "D205", "group": "2", "topic": "2.3", "level": 2, "q": "Cách đặt tên tệp nào thuận tiện nhất cho tra cứu, sắp xếp?", "options": ["baocao moi nhat.docx", "BC.docx", "2026-12-07_BaoCao_ChuyenDoiSo_v2.docx", "ban cuoi cung (2).docx"], "answer": 2, "explain": "Tên có ngày (năm-tháng-ngày), nội dung và phiên bản giúp sắp xếp, tìm kiếm dễ dàng." },
+
+    { "id": "D301", "group": "3", "topic": "3.1", "level": 1, "q": "Khi gửi thư điện tử, trường BCC dùng để?", "options": ["Gửi bản sao mà những người nhận khác không thấy địa chỉ", "Đánh dấu thư quan trọng", "Đính kèm tệp lớn", "Hẹn giờ gửi thư"], "answer": 0, "explain": "BCC (Blind Carbon Copy) ẩn địa chỉ người nhận với những người nhận khác." },
+    { "id": "D302", "group": "3", "topic": "3.1", "level": 1, "q": "Trong cuộc họp trực tuyến, khi không phát biểu nên?", "options": ["Tắt camera và rời cuộc họp", "Tắt micro", "Bật loa ngoài to hơn", "Chia sẻ màn hình"], "answer": 1, "explain": "Tắt micro giúp tránh tiếng ồn ảnh hưởng đến cuộc họp." },
+    { "id": "D303", "group": "3", "topic": "3.2", "level": 2, "q": "Văn bản điện tử được ký số bởi người có thẩm quyền và ký số của cơ quan theo quy định có giá trị pháp lý như thế nào?", "options": ["Chỉ có giá trị tham khảo", "Phải in ra và đóng dấu mới có giá trị", "Có giá trị pháp lý như bản gốc văn bản giấy", "Chỉ có giá trị trong nội bộ cơ quan"], "answer": 2, "explain": "Nghị định 30/2020/NĐ-CP quy định văn bản điện tử được ký số đúng quy định có giá trị pháp lý như bản gốc văn bản giấy.", "ref": "Nghị định 30/2020/NĐ-CP" },
+    { "id": "D304", "group": "3", "topic": "3.2", "level": 2, "q": "Việc quản lý thiết bị ký số (USB token, SIM ký số) nào sau đây là đúng?", "options": ["Giao cho văn thư giữ hộ cùng mã PIN", "Ghi mã PIN lên thiết bị để khỏi quên", "Dùng chung một thiết bị cho cả phòng", "Tự quản lý thiết bị và mã PIN, không giao cho người khác"], "answer": 3, "explain": "Chữ ký số gắn với cá nhân; giao thiết bị và mã PIN cho người khác có thể dẫn đến ký sai thẩm quyền." },
+    { "id": "D305", "group": "3", "topic": "3.3", "level": 2, "q": "Theo Bộ quy tắc ứng xử trên mạng xã hội, cán bộ, công chức KHÔNG nên làm gì?", "options": ["Chia sẻ thông tin chính thức từ cổng thông tin của phường", "Đăng tải thông tin chưa được kiểm chứng hoặc thông tin nội bộ của cơ quan", "Sử dụng ngôn từ lịch sự, tôn trọng", "Báo cáo nội dung vi phạm pháp luật"], "answer": 1, "explain": "Bộ quy tắc yêu cầu không đăng tải thông tin sai sự thật, chưa kiểm chứng; cán bộ phải giữ bí mật thông tin nội bộ.", "ref": "QĐ 874/QĐ-BTTTT" },
+
+    { "id": "D401", "group": "4", "topic": "4.1", "level": 1, "q": "Phông chữ dùng trong văn bản hành chính là?", "options": ["Arial", "Calibri", "Times New Roman", "Tahoma"], "answer": 2, "explain": "Văn bản hành chính sử dụng phông chữ Times New Roman, bộ mã ký tự Unicode.", "ref": "Nghị định 30/2020/NĐ-CP" },
+    { "id": "D402", "group": "4", "topic": "4.1", "level": 1, "q": "Hàm =SUM(A1:A10) trong bảng tính dùng để?", "options": ["Tính tổng các ô từ A1 đến A10", "Đếm số ô từ A1 đến A10", "Tính trung bình các ô từ A1 đến A10", "Tìm giá trị lớn nhất"], "answer": 0, "explain": "SUM tính tổng; COUNT đếm; AVERAGE tính trung bình; MAX tìm giá trị lớn nhất." },
+    { "id": "D403", "group": "4", "topic": "4.1", "level": 2, "q": "Để đếm số người có kết quả \"Đạt\" trong cột B, dùng hàm nào?", "options": ["=SUM(B:B)", "=COUNTIF(B:B;\"Đạt\")", "=AVERAGE(B:B)", "=VLOOKUP(\"Đạt\";B:B)"], "answer": 1, "explain": "COUNTIF đếm số ô thỏa mãn một điều kiện." },
+    { "id": "D404", "group": "4", "topic": "4.1", "level": 2, "q": "Địa chỉ ô nào KHÔNG thay đổi khi sao chép công thức sang ô khác?", "options": ["A1", "A$1", "$A1", "$A$1"], "answer": 3, "explain": "$A$1 là địa chỉ tuyệt đối, cố định cả cột và hàng." },
+    { "id": "D405", "group": "4", "topic": "4.2", "level": 2, "q": "Cần in 200 giấy mời có tên, địa chỉ khác nhau từ danh sách trong bảng tính, cách nhanh nhất là?", "options": ["Soạn từng giấy mời", "Sao chép một giấy mời rồi sửa tay từng tên", "Dùng chức năng trộn thư (Mail Merge)", "Viết tay vào giấy mời in sẵn"], "answer": 2, "explain": "Trộn thư tự động điền dữ liệu từ danh sách vào mẫu văn bản." },
+
+    { "id": "D501", "group": "5", "topic": "5.1", "level": 1, "q": "Mật khẩu nào sau đây an toàn nhất?", "options": ["12345678", "nguyenvana1980", "matkhau", "T0dp#Ocd!2026xQ"], "answer": 3, "explain": "Mật khẩu mạnh dài, kết hợp chữ hoa, chữ thường, số, ký tự đặc biệt và không chứa thông tin cá nhân." },
+    { "id": "D502", "group": "5", "topic": "5.1", "level": 1, "q": "Mã OTP gửi về điện thoại có thể cung cấp cho ai?", "options": ["Nhân viên ngân hàng gọi điện xác minh", "Không cung cấp cho bất kỳ ai", "Người tự xưng là công an", "Nhân viên nhà mạng"], "answer": 1, "explain": "OTP là mã xác thực giao dịch; kẻ gian thường giả danh ngân hàng, công an, nhà mạng để lấy mã." },
+    { "id": "D503", "group": "5", "topic": "5.1", "level": 1, "q": "Tổ hợp phím nhanh để khóa màn hình máy tính Windows khi rời chỗ làm việc là?", "options": ["Windows + L", "Ctrl + C", "Alt + F4", "Windows + D"], "answer": 0, "explain": "Windows + L khóa máy ngay, tránh người khác sử dụng tài khoản của bạn." },
+    { "id": "D504", "group": "5", "topic": "5.1", "level": 2, "q": "Một người gọi điện tự xưng là cán bộ công an, yêu cầu cài ứng dụng qua đường link để \"cập nhật định danh\". Bạn nên?", "options": ["Làm theo hướng dẫn vì là yêu cầu của cơ quan chức năng", "Cung cấp số CCCD để họ tự cập nhật", "Không làm theo, ngắt cuộc gọi và xác minh trực tiếp với cơ quan công an", "Cài ứng dụng nhưng không nhập mật khẩu"], "answer": 2, "explain": "Cơ quan công an không yêu cầu cài ứng dụng qua đường link gửi qua điện thoại; đây là thủ đoạn lừa đảo phổ biến." },
+    { "id": "D505", "group": "5", "topic": "5.1", "level": 2, "q": "Xác thực hai yếu tố là gì?", "options": ["Dùng hai mật khẩu khác nhau", "Đăng nhập trên hai thiết bị", "Hai người cùng biết mật khẩu", "Kết hợp mật khẩu với một yếu tố khác như mã trên điện thoại"], "answer": 3, "explain": "Kể cả khi lộ mật khẩu, kẻ gian vẫn cần yếu tố thứ hai để đăng nhập." },
+    { "id": "D506", "group": "5", "topic": "5.2", "level": 2, "q": "Thông tin nào KHÔNG được nhập vào công cụ AI công cộng (chatbot miễn phí trên mạng)?", "options": ["Câu hỏi về cách dùng hàm trong bảng tính", "Dữ liệu cá nhân của người dân và tài liệu mật", "Yêu cầu gợi ý dàn ý bài phát biểu", "Văn bản pháp luật đã công bố công khai"], "answer": 1, "explain": "Dữ liệu nhập vào AI công cộng có thể bị lưu trữ, sử dụng ngoài tầm kiểm soát của cơ quan." },
+    { "id": "D507", "group": "5", "topic": "5.3", "level": 2, "q": "Hiện tượng \"ảo giác\" (hallucination) của AI là gì?", "options": ["AI tạo ra thông tin sai nhưng trông như thật", "AI chạy chậm khi nhiều người dùng", "AI từ chối trả lời câu hỏi", "AI hiển thị hình ảnh mờ"], "answer": 0, "explain": "Vì AI có thể bịa thông tin, cán bộ phải kiểm tra lại mọi nội dung trước khi sử dụng." },
+
+    { "id": "D601", "group": "6", "topic": "6.1", "level": 1, "q": "Tổ hợp phím mở Task Manager để đóng ứng dụng bị treo trên Windows là?", "options": ["Ctrl + Shift + Esc", "Ctrl + Z", "Windows + E", "Alt + Tab"], "answer": 0, "explain": "Ctrl + Shift + Esc mở trực tiếp Task Manager." },
+    { "id": "D602", "group": "6", "topic": "6.1", "level": 1, "q": "Máy tính đột ngột không vào được mạng, việc đầu tiên nên làm là?", "options": ["Cài lại hệ điều hành", "Kiểm tra cáp mạng/Wi-Fi và khởi động lại thiết bị", "Mua bộ phát Wi-Fi mới", "Gỡ toàn bộ phần mềm"], "answer": 1, "explain": "Bắt đầu từ những bước đơn giản nhất trước khi báo bộ phận kỹ thuật." },
+    { "id": "D603", "group": "6", "topic": "6.1", "level": 2, "q": "Máy tính chạy chậm bất thường, hiện quảng cáo lạ sau khi cài một phần mềm tải trên mạng. Cách xử lý phù hợp?", "options": ["Tiếp tục làm việc bình thường", "Cài thêm phần mềm tăng tốc", "Ngắt mạng, quét mã độc và báo bộ phận công nghệ thông tin", "Chuyển tài liệu sang USB rồi mang sang máy khác"], "answer": 2, "explain": "Đây là dấu hiệu nhiễm mã độc; cần cô lập máy và nhờ bộ phận kỹ thuật xử lý." },
+    { "id": "D604", "group": "6", "topic": "6.2", "level": 2, "q": "Trước khi số hóa một quy trình giải quyết công việc, nên làm gì?", "options": ["Số hóa ngay nguyên trạng để tiết kiệm thời gian", "Rà soát, cắt giảm bước thừa và giấy tờ trùng lặp", "Tăng thêm bước kiểm tra trên giấy", "Chờ có phần mềm mới rồi mới tính"], "answer": 1, "explain": "Số hóa quy trình chưa hợp lý chỉ làm việc kém hiệu quả diễn ra nhanh hơn." },
+    { "id": "D605", "group": "6", "topic": "6.1", "level": 2, "q": "Khi cần một công cụ số cho công việc, nên ưu tiên phương án nào?", "options": ["Tự mua phần mềm riêng cho từng phòng", "Dùng phần mềm bẻ khóa cho tiết kiệm", "Dùng nền tảng, hệ thống dùng chung đã được triển khai", "Dùng ứng dụng cá nhân bất kỳ"], "answer": 2, "explain": "Nền tảng dùng chung bảo đảm liên thông dữ liệu, an toàn và tránh đầu tư trùng lặp." },
+
+    { "id": "D701", "group": "7", "topic": "7.1", "level": 1, "q": "Địa chỉ Cổng Dịch vụ công quốc gia là?", "options": ["dichvucong.com", "dichvucong.gov.vn", "congdichvu.vn", "dvc.com.vn"], "answer": 1, "explain": "Cổng Dịch vụ công quốc gia có địa chỉ dichvucong.gov.vn." },
+    { "id": "D702", "group": "7", "topic": "7.1", "level": 1, "q": "Người dân có thể đăng nhập Cổng Dịch vụ công quốc gia bằng tài khoản nào?", "options": ["Tài khoản mạng xã hội", "Tài khoản định danh điện tử VNeID", "Tài khoản ngân hàng", "Không cần tài khoản"], "answer": 1, "explain": "Tài khoản định danh điện tử VNeID được dùng để đăng nhập các dịch vụ công trực tuyến." },
+    { "id": "D703", "group": "7", "topic": "7.1", "level": 2, "q": "Việc nào sau đây vi phạm quy định sử dụng tài khoản trên hệ thống dùng chung?", "options": ["Đổi mật khẩu khi được cấp lần đầu", "Đăng xuất khi dùng máy tính chung", "Cho đồng nghiệp mượn tài khoản để xử lý hồ sơ giúp", "Báo cáo khi nghi ngờ tài khoản bị lộ"], "answer": 2, "explain": "Mỗi tài khoản gắn với trách nhiệm cá nhân; cho mượn tài khoản làm mất khả năng truy vết." },
+    { "id": "D704", "group": "7", "topic": "7.2", "level": 2, "q": "Dashboard điều hành có tác dụng chính là gì?", "options": ["Thay thế toàn bộ báo cáo bằng văn bản", "Tổng hợp, trực quan hóa số liệu để lãnh đạo theo dõi và chỉ đạo kịp thời", "Lưu trữ hồ sơ giấy", "Thay cán bộ nhập dữ liệu"], "answer": 1, "explain": "Dashboard chỉ chính xác khi dữ liệu nguồn được cập nhật đầy đủ, đúng hạn." },
+    { "id": "D705", "group": "7", "topic": "7.3", "level": 2, "q": "Khi dữ liệu đã có trong cơ sở dữ liệu được kết nối, chia sẻ, người dân làm thủ tục có phải cung cấp lại thông tin đó không?", "options": ["Không phải cung cấp lại", "Phải nộp lại bản giấy", "Phải nộp bản sao chứng thực", "Tùy cán bộ yêu cầu"], "answer": 0, "explain": "Liên thông, chia sẻ dữ liệu giúp giảm giấy tờ và thời gian cho người dân." },
+
+    { "id": "D801", "group": "8", "topic": "8.2", "level": 1, "q": "\"Ra quyết định dựa trên dữ liệu\" nghĩa là?", "options": ["Quyết định theo kinh nghiệm cá nhân", "Dùng số liệu được thu thập, phân tích để đánh giá và chọn phương án", "Để phần mềm tự quyết định thay lãnh đạo", "Quyết định theo ý kiến số đông trên mạng xã hội"], "answer": 1, "explain": "Dữ liệu giúp quyết định khách quan hơn; người có thẩm quyền vẫn chịu trách nhiệm quyết định." },
+    { "id": "D802", "group": "8", "topic": "8.2", "level": 1, "q": "KPI là gì?", "options": ["Tên một phần mềm văn phòng", "Mật khẩu hệ thống", "Chỉ số đo lường kết quả thực hiện công việc", "Loại chữ ký số"], "answer": 2, "explain": "KPI (Key Performance Indicator) là chỉ số đánh giá mức độ hoàn thành mục tiêu." },
+    { "id": "D803", "group": "8", "topic": "8.1", "level": 2, "q": "Khi đưa một phần mềm mới vào sử dụng tại cơ quan, việc nào giúp giảm sự e ngại của cán bộ?", "options": ["Yêu cầu dùng ngay, không cần hướng dẫn", "Giữ song song quy trình giấy vô thời hạn", "Phạt người chưa dùng được", "Giải thích lợi ích, tập huấn và có người hỗ trợ tại chỗ"], "answer": 3, "explain": "Quản trị thay đổi cần truyền thông, đào tạo và hỗ trợ để mọi người cùng thực hiện." },
+    { "id": "D804", "group": "8", "topic": "8.1", "level": 2, "q": "Vai trò của người đứng đầu trong chuyển đổi số tại cơ quan là gì?", "options": ["Giao toàn bộ cho bộ phận công nghệ thông tin", "Trực tiếp chỉ đạo, gương mẫu sử dụng các hệ thống số", "Chỉ ký duyệt kinh phí", "Chờ cấp trên hướng dẫn chi tiết"], "answer": 1, "explain": "Sự gương mẫu và chỉ đạo trực tiếp của người đứng đầu là yếu tố quan trọng để chuyển đổi số thành công." },
+    { "id": "D805", "group": "8", "topic": "8.2", "level": 2, "q": "Số liệu trên dashboard có điểm bất thường so với thực tế. Lãnh đạo nên làm gì trước khi ra quyết định?", "options": ["Ra quyết định ngay theo số liệu", "Bỏ qua dashboard, dùng cảm tính", "Kiểm tra nguồn dữ liệu và việc cập nhật của các bộ phận", "Xóa số liệu bất thường"], "answer": 2, "explain": "Quyết định dựa trên dữ liệu chỉ đúng khi dữ liệu đầy đủ, chính xác." }
+  ]
+}

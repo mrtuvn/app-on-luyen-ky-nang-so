@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1c2f6e">
+  <meta name="description" content="Tự học, tự ôn tập nâng cao năng lực số cho cán bộ, công chức, viên chức, người lao động phường Ô Chợ Dừa">
+  <title>Năng lực số – Phường Ô Chợ Dừa</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="preload" href="/icons/logo-ocd-34x34.png" as="image">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Năng lực số">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+  <script>
+    // Áp cỡ chữ đã chọn trước khi vẽ trang để không bị giật.
+    try { document.documentElement.style.setProperty('--app-scale', JSON.parse(localStorage.getItem('nls.fontScale')) || 1); } catch (e) {}
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body class="min-h-dvh flex flex-col">
+  <header class="brand-gradient sticky top-0 z-20 text-white shadow-md pt-[env(safe-area-inset-top)]">
+    <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-2.5">
+      <a href="#/" class="flex min-w-0 items-center gap-2.5">
+        <img src="icons/logo-ocd-34x34.png" alt="logo" width="34" height="34">
+        <span class="truncate font-bold sm:text-lg">Ôn tập năng lực số <span class="font-normal text-white/80 max-sm:hidden">· Phường Ô Chợ Dừa</span></span>
+      </a>
+      <div class="flex shrink-0 gap-2" role="group" aria-label="Cỡ chữ">
+        <button type="button" data-install class="rounded-lg bg-white px-2.5 py-1 text-sm font-semibold text-brand-800 sm:hidden" hidden>Cài đặt</button>
+        <button type="button" data-font="-1" class="rounded-lg border border-white/50 px-2.5 py-1 text-sm font-semibold hover:bg-white/15" aria-label="Giảm cỡ chữ">A-</button>
+        <button type="button" data-font="1" class="rounded-lg border border-white/50 px-2.5 py-1 text-sm font-semibold hover:bg-white/15" aria-label="Tăng cỡ chữ">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="offline" class="bg-amber-100 px-4 py-1.5 text-center text-sm text-amber-900" hidden>Đang ngoại tuyến – dùng dữ liệu đã lưu trên máy</div>
+
+  <main id="view" tabindex="-1" class="mx-auto w-full max-w-3xl flex-1 px-4 py-5 outline-none">
+    <noscript><p class="card">Vui lòng bật JavaScript để sử dụng ứng dụng.</p></noscript>
+  </main>
+
+  <footer class="mx-auto w-full max-w-3xl px-4 xs:pb-[20px] md:pb-24 pt-4 text-center text-sm text-slate-500">
+    <nav class="mb-3 flex flex-wrap justify-center gap-x-4 gap-y-1 font-medium text-brand-700">
+      <a href="#/gioi-thieu" class="hover:underline">Giới thiệu, căn cứ</a>
+      <a href="#/thong-ke" class="hover:underline">Thống kê truy cập</a>
+      <a href="#/ho-so" class="hover:underline">Hồ sơ</a>
+    </nav>
+    <p>Hotline kỹ thuật: <a href="tel:0936536599" class="hover:underline">0936.536.599</a><br/> Đ/c Tú: Nhân viên - Phòng Kinh tế</p>
+    <p>Ứng dụng tự học, tự ôn tập năng lực số của <b class="text-slate-700">UBND phường Ô Chợ Dừa</b>.</p>
+    <p>Chịu trách nhiệm nội dung: Ủy ban nhân dân phường Ô Chợ Dừa</p>
+    <p>Công cụ ôn tập, không phải kỳ đánh giá chính thức. Họ tên và bài làm chỉ lưu trên thiết bị cá nhân người sử dụng.</p>
+    <p>Hệ thống không lưu trữ thông tin cá nhân (số điện thoại, địa chỉ, số căn cước)</p>
+  </footer>
+
+  <button type="button" data-install class="btn btn-primary fixed bottom-4 right-4 z-30 rounded-full px-5 max-sm:hidden" hidden>Cài đặt ứng dụng</button>
+  <div id="toast" role="status" aria-live="polite"
+    class="pointer-events-none fixed bottom-20 left-1/2 z-40 max-w-[calc(100%-2rem)] -translate-x-1/2 translate-y-4 rounded-xl bg-slate-900 px-4 py-2.5 text-sm text-white opacity-0 transition"></div>
+</body>
+</html>
